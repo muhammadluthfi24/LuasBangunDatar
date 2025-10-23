@@ -1,3 +1,6 @@
+// Program Hitung Luas
+// by @LuthfiFarizqi
+
 import java.util.Scanner;
 
 public class HitungLuas {
